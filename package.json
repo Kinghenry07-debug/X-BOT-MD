@@ -8,7 +8,7 @@
     "npm": ">=10.x"
   },
   "scripts": {
-    "start": "pm2 start index.js --deep-monitoring --attach --name XBOT-MD",
+    "start": "node init && pm2 start index.js --deep-monitoring --attach --name XBOT-MD",
     "stop": "pm2 stop XBOT-MD",
     "restart": "pm2 restart XBOT-MD"
   },
@@ -19,7 +19,7 @@
     "@dark-yasiya/scrap": "1.0.1",
     "@dark-yasiya/yt-dl.js": "latest",
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
-    "@chatgptweb/chatgpt-api" :"latest",
+    "@chatgptweb/chatgpt-api": "latest",
     "@mrnima/facebook-downloader": "1.0.0",
     "@mrnima/tiktok-downloader": "1.0.0",
     "@vitalets/google-translate-api": "^9.2.0",
@@ -56,7 +56,7 @@
     "pdf-lib": "^1.17.1",
     "pdfkit": "^0.14.0",
     "pino": "^7.0.5",
-    "openai":"latest",
+    "openai": "latest",
     "pm2": "latest",
     "qrcode-reader": "^1.0.4",
     "qrcode-terminal": "^0.12.0",
@@ -64,7 +64,7 @@
     "sequelize": "^6.37.5",
     "sqlite3": "latest",
     "util": "^0.12.4",
-    "vm": "^0.1.0",
+    "vm2": "^3.9.17",
     "wa-sticker-formatter": "^4.4.4",
     "wa_set_pkg": "1.0.5",
     "@octokit/rest": "^20.0.0",
